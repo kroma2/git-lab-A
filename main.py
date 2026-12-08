@@ -1,3 +1,4 @@
-print("Kalkulator")
 print("Odejmowanie")
+
+
 
