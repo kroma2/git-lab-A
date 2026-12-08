@@ -1,1 +1,3 @@
 print("Kalkulator")
+print("Odejmowanie")
+
