@@ -1,2 +1,2 @@
-print("Kalkulator")
 print("Dodawanie")
+
