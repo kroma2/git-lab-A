@@ -1,1 +1,2 @@
 print("Kalkulator")
+print("Dodawanie")
